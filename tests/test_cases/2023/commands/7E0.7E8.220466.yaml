@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220466
 test_cases:
 - expected_values:
-    MAVERICK_TIP_DES_ABS: 13.45082
-  response: 7E8056204662F7D
+    MAVERICK_TIP_DES_ABS: 13.42648
+  response: 7E8056204662F67
 - expected_values:
     MAVERICK_TIP_DES_ABS: 13.58028
   response: 7E8056204662FF2
