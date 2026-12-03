@@ -7,8 +7,8 @@ test_cases:
     MAVERICK_VEH_BAT_B_CURRENT: 7.96875
   response: 72E0562423C00FF
 - expected_values:
-    MAVERICK_VEH_BAT_B_CURRENT: 8.03125
-  response: 72E0562423C0101
+    MAVERICK_VEH_BAT_B_CURRENT: -32
+  response: 72E0562423CFC00
 - expected_values:
     MAVERICK_VEH_BAT_B_CURRENT: -6.9375
   response: 72E0562423CFF22
