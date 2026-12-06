@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     MAVERICK_NORM_CUM_CHG_IGN_ON: 47.8
   response: 72E0562401E01DE
+- expected_values:
+    MAVERICK_NORM_CUM_CHG_IGN_ON: 60
+  response: 72E0562401E0258

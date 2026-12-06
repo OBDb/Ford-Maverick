@@ -10,5 +10,8 @@ test_cases:
     MAVERICK_PF_DIFF_P_FEEDBACK_V: 1.98722
   response: 7E8056203E307F2
 - expected_values:
+    MAVERICK_PF_DIFF_P_FEEDBACK_V: 2.02825
+  response: 7E8056203E3081C
+- expected_values:
     MAVERICK_PF_DIFF_P_FEEDBACK_V: 2.1113
   response: 7E8056203E30871
