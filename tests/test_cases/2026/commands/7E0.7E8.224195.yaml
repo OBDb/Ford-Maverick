@@ -10,8 +10,8 @@ test_cases:
     MAVERICK_DTE_DISP: 873.4
   response: '7E8 05 62 41 95 22 1E '
 - expected_values:
-    MAVERICK_DTE_DISP: 27.6
-  response: '7E8056241950114'
+    MAVERICK_DTE_DISP: 21.4
+  response: 7E80562419500D6
 - expected_values:
     MAVERICK_DTE_DISP: 76.7
   response: 7E80562419502FF
@@ -19,5 +19,5 @@ test_cases:
     MAVERICK_DTE_DISP: 76.8
   response: '7E8056241950300'
 - expected_values:
-    MAVERICK_DTE_DISP: 922.1
-  response: '7E8056241952405'
+    MAVERICK_DTE_DISP: 921.6
+  response: '7E8056241952400'
