@@ -19,6 +19,9 @@ test_cases:
     MAVERICK_NORM_CUM_DCHG_BAT_OFF: 1.5
   response: 72E05624026000F
 - expected_values:
+    MAVERICK_NORM_CUM_DCHG_BAT_OFF: 1.6
+  response: '72E056240260010'
+- expected_values:
     MAVERICK_NORM_CUM_DCHG_BAT_OFF: 13.4
   response: '72E056240260086'
 - expected_values:
