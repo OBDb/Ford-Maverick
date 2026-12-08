@@ -27,3 +27,6 @@ test_cases:
 - expected_values:
     MAVERICK_PCM_VEH_ODO: 6554.2
   response: 7E80762F4A600010006
+- expected_values:
+    MAVERICK_PCM_VEH_ODO: 17218
+  response: 7E80762F4A60002A094
