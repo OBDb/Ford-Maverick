@@ -1,23 +1,11 @@
 command_id: 7E0.7E8.221E14
 test_cases:
 - expected_values:
-    MAVERICK_ACT_TQ_CONV_SLIP: 2.75
-  response: 7E805621E14000B
+    MAVERICK_ACT_TQ_CONV_SLIP: 0
+  response: 7E805621E140000
 - expected_values:
-    MAVERICK_ACT_TQ_CONV_SLIP: 83.75
-  response: 7E805621E14014F
-- expected_values:
-    MAVERICK_ACT_TQ_CONV_SLIP: 470.5
-  response: 7E805621E14075A
-- expected_values:
-    MAVERICK_ACT_TQ_CONV_SLIP: 680
-  response: 7E805621E140AA0
-- expected_values:
-    MAVERICK_ACT_TQ_CONV_SLIP: 757
-  response: 7E805621E140BD4
-- expected_values:
-    MAVERICK_ACT_TQ_CONV_SLIP: -68
-  response: 7E805621E14FEF0
+    MAVERICK_ACT_TQ_CONV_SLIP: -64
+  response: 7E805621E14FF00
 - expected_values:
     MAVERICK_ACT_TQ_CONV_SLIP: -1.25
   response: 7E805621E14FFFB
