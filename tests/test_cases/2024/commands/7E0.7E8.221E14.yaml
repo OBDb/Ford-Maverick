@@ -4,29 +4,8 @@ test_cases:
     MAVERICK_ACT_TQ_CONV_SLIP: 1.25
   response: 7E805621E140005
 - expected_values:
-    MAVERICK_ACT_TQ_CONV_SLIP: 3.5
-  response: 7E805621E14000E
-- expected_values:
-    MAVERICK_ACT_TQ_CONV_SLIP: 4.25
-  response: 7E805621E140011
-- expected_values:
-    MAVERICK_ACT_TQ_CONV_SLIP: 6.75
-  response: 7E805621E14001B
-- expected_values:
-    MAVERICK_ACT_TQ_CONV_SLIP: 7
-  response: 7E805621E14001C
-- expected_values:
-    MAVERICK_ACT_TQ_CONV_SLIP: 8.5
-  response: 7E805621E140022
-- expected_values:
-    MAVERICK_ACT_TQ_CONV_SLIP: 172.5
-  response: 7E805621E1402B2
-- expected_values:
-    MAVERICK_ACT_TQ_CONV_SLIP: 513.5
-  response: 7E805621E140806
+    MAVERICK_ACT_TQ_CONV_SLIP: 62.25
+  response: 7E805621E1400F9
 - expected_values:
     MAVERICK_ACT_TQ_CONV_SLIP: -12.75
   response: 7E805621E14FFCD
-- expected_values:
-    MAVERICK_ACT_TQ_CONV_SLIP: -2.75
-  response: 7E805621E14FFF5

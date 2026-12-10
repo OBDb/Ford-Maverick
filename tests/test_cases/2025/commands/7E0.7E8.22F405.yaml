@@ -4,5 +4,5 @@ test_cases:
     MAVERICK_CYL_HEAD_T_7E0_2: 9
   response: 7E80462F40531
 - expected_values:
-    MAVERICK_CYL_HEAD_T_7E0_2: 83
-  response: 7E80462F4057B
+    MAVERICK_CYL_HEAD_T_7E0_2: 84
+  response: 7E80462F4057C

@@ -5,4 +5,4 @@ test_cases:
   response: 7E8046203C00C
 - expected_values:
     MAVERICK_MIS_MON_STAT: 1
-  response: 7E8046203C0F5
+  response: 7E8046203C0F6
