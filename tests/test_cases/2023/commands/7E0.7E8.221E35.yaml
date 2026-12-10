@@ -19,6 +19,9 @@ test_cases:
     MAVERICK_DES_TQ_CONV_SLIP: 41.25
   response: 7E805621E3500A5
 - expected_values:
+    MAVERICK_DES_TQ_CONV_SLIP: 85.25
+  response: 7E805621E350155
+- expected_values:
     MAVERICK_DES_TQ_CONV_SLIP: 187.5
   response: 7E805621E3502EE
 - expected_values:

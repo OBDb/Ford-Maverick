@@ -4,8 +4,8 @@ test_cases:
     MAVERICK_ACT_TQ_CONV_SLIP: 0
   response: 7E805621E140000
 - expected_values:
+    MAVERICK_ACT_TQ_CONV_SLIP: -64.25
+  response: 7E805621E14FEFF
+- expected_values:
     MAVERICK_ACT_TQ_CONV_SLIP: -64
   response: 7E805621E14FF00
-- expected_values:
-    MAVERICK_ACT_TQ_CONV_SLIP: -1.25
-  response: 7E805621E14FFFB
