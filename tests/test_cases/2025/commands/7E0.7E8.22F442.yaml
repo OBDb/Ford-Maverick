@@ -1,8 +1,11 @@
 command_id: 7E0.7E8.22F442
 test_cases:
 - expected_values:
-    MAVERICK_BAT_V_7E0: 12.985
-  response: 7E80562F44232B9
+    MAVERICK_BAT_V_7E0: 12.593
+  response: 7E80562F4423131
+- expected_values:
+    MAVERICK_BAT_V_7E0: 15.054
+  response: 7E80562F4423ACE
 - expected_values:
     MAVERICK_BAT_V_7E0: 15.116
   response: 7E80562F4423B0C
