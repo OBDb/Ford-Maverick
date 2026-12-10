@@ -4,8 +4,11 @@ test_cases:
     MAVERICK_BAT_V_7E0: 12.593
   response: 7E80562F4423131
 - expected_values:
-    MAVERICK_BAT_V_7E0: 15.054
-  response: 7E80562F4423ACE
+    MAVERICK_BAT_V_7E0: 14.841
+  response: 7E80562F44239F9
+- expected_values:
+    MAVERICK_BAT_V_7E0: 14.848
+  response: 7E80562F4423A00
 - expected_values:
     MAVERICK_BAT_V_7E0: 15.116
   response: 7E80562F4423B0C
