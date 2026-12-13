@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     MAVERICK_ODO_7E0: 61508
   response: 7E80662DD0100F044
+- expected_values:
+    MAVERICK_ODO_7E0: 92077
+  response: 7E80662DD010167AD
