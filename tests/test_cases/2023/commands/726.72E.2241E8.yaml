@@ -4,5 +4,5 @@ test_cases:
     MAVERICK_VEH_BAT_B_V: 10.55
   response: 72E046241E85B
 - expected_values:
-    MAVERICK_VEH_BAT_B_V: 14.9
-  response: 72E046241E8B2
+    MAVERICK_VEH_BAT_B_V: 15.25
+  response: 72E046241E8B9

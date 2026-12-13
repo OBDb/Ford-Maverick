@@ -1,8 +1,17 @@
 command_id: 7E0.011F
 test_cases:
 - expected_values:
+    RUNTM: 102
+  response: 7E804411F0066
+- expected_values:
+    RUNTM: 121
+  response: 7E804411F0079
+- expected_values:
     RUNTM: 148
   response: 7E804411F0094
+- expected_values:
+    RUNTM: 243
+  response: 7E804411F00F3
 - expected_values:
     RUNTM: 341
   response: 7E804411F0155

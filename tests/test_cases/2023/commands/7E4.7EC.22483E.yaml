@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     MAVERICK_SOC_VARIATION_BAT: 0.831
   response: 7EC0562483E033F
+- expected_values:
+    MAVERICK_SOC_VARIATION_BAT: 1.18
+  response: 7EC0562483E049C
