@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F431
 test_cases:
 - expected_values:
-    MAVERICK_DIST_DTC_CLR: 1432
-  response: 7E80562F4310598
+    MAVERICK_DIST_DTC_CLR: 332
+  response: 7E80562F431014C
 - expected_values:
     MAVERICK_DIST_DTC_CLR: 2559
   response: 7E80562F43109FF
