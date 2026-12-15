@@ -4,11 +4,5 @@ test_cases:
     MAVERICK_HYBRID_BAT_PACK: 51.76471
   response: 7EC0462F45B84
 - expected_values:
-    MAVERICK_HYBRID_BAT_PACK: 52.94118
-  response: 7EC0462F45B87
-- expected_values:
-    MAVERICK_HYBRID_BAT_PACK: 53.72549
-  response: 7EC0462F45B89
-- expected_values:
-    MAVERICK_HYBRID_BAT_PACK: 54.11765
-  response: 7EC0462F45B8A
+    MAVERICK_HYBRID_BAT_PACK: 65.4902
+  response: 7EC0462F45BA7

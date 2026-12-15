@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.224194
 test_cases:
 - expected_values:
-    MAVERICK_DTE: 11
-  response: 7E805624194006E
+    MAVERICK_DTE: 7.7
+  response: 7E805624194004D
 - expected_values:
     MAVERICK_DTE: 127.9
   response: 7E80562419404FF
