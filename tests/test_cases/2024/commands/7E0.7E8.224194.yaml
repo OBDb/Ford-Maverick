@@ -4,8 +4,8 @@ test_cases:
     MAVERICK_DTE: 1.4
   response: 7E805624194000E
 - expected_values:
-    MAVERICK_DTE: 127.9
-  response: 7E80562419404FF
+    MAVERICK_DTE: 102.3
+  response: 7E80562419403FF
 - expected_values:
     MAVERICK_DTE: 128
   response: '7E8056241940500'
