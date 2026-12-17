@@ -1,8 +1,8 @@
 command_id: 726.72E.22423C
 test_cases:
 - expected_values:
-    MAVERICK_VEH_BAT_B_CURRENT: 0.15625
-  response: 72E0562423C0005
+    MAVERICK_VEH_BAT_B_CURRENT: 0.125
+  response: 72E0562423C0004
 - expected_values:
     MAVERICK_VEH_BAT_B_CURRENT: 7.96875
   response: 72E0562423C00FF
