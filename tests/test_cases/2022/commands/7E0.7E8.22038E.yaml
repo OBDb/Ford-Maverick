@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22038E
 test_cases:
 - expected_values:
+    MAVERICK_EVAP_V: 905
+  response: 7E80562038E0389
+- expected_values:
     MAVERICK_EVAP_V: 990
   response: 7E80562038E03DE
 - expected_values:

@@ -4,11 +4,11 @@ test_cases:
     MAVERICK_ECT: 31.28125
   response: 7E80562038F07D2
 - expected_values:
+    MAVERICK_ECT: 52.09375
+  response: 7E80562038F0D06
+- expected_values:
+    MAVERICK_ECT: 55.64062
+  response: 7E80562038F0DE9
+- expected_values:
     MAVERICK_ECT: 93.64062
   response: 7E80562038F1769
-- expected_values:
-    MAVERICK_ECT: 93.96875
-  response: 7E80562038F177E
-- expected_values:
-    MAVERICK_ECT: 94.32812
-  response: 7E80562038F1795

@@ -8,3 +8,6 @@ test_cases:
 - expected_values:
     MAVERICK_DTE_DISP: 527.1
   response: '7E8056241951497'
+- expected_values:
+    MAVERICK_DTE_DISP: 578.8
+  response: 7E805624195169C

@@ -17,3 +17,6 @@ test_cases:
 - expected_values:
     MAVERICK_ENG_RUN_TIME: 95
   response: 7E80562F41F005F
+- expected_values:
+    MAVERICK_ENG_RUN_TIME: 2217
+  response: 7E80562F41F08A9

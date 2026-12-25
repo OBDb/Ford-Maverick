@@ -18,6 +18,9 @@ test_cases:
     MAVERICK_VEH_BAT_CURRENT: -3
   response: 72E0462402B7C
 - expected_values:
+    MAVERICK_VEH_BAT_CURRENT: 1
+  response: 72E0462402B80
+- expected_values:
     MAVERICK_VEH_BAT_CURRENT: 3
   response: 72E0462402B82
 - expected_values:

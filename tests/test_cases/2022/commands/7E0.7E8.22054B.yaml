@@ -8,3 +8,6 @@ test_cases:
 - expected_values:
     MAVERICK_PCM_ENG_OIL_LIFE_REM: 29
   response: 7E80462054B1D
+- expected_values:
+    MAVERICK_PCM_ENG_OIL_LIFE_REM: 98
+  response: 7E80462054B62

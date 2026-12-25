@@ -12,6 +12,9 @@ test_cases:
     MAVERICK_12V_V: 11.9
   response: 72E0462402A76
 - expected_values:
+    MAVERICK_12V_V: 12.3
+  response: 72E0462402A7E
+- expected_values:
     MAVERICK_12V_V: 12.4
   response: 72E0462402A80
 - expected_values:
@@ -20,3 +23,6 @@ test_cases:
 - expected_values:
     MAVERICK_12V_V: 14.3
   response: 72E0462402AA6
+- expected_values:
+    MAVERICK_12V_V: 15.1
+  response: 72E0462402AB6

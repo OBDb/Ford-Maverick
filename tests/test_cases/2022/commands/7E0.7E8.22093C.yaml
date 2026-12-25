@@ -20,3 +20,6 @@ test_cases:
 - expected_values:
     MAVERICK_ETC_ANG_ACT: 7.82031
   response: 7E80562093C0FA4
+- expected_values:
+    MAVERICK_ETC_ANG_ACT: 9.86719
+  response: 7E80562093C13BC

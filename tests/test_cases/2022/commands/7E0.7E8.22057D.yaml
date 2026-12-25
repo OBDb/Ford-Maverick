@@ -6,6 +6,9 @@ test_cases:
     22057D
     7E80462057D88
 - expected_values:
+    MAVERICK_AAT_ALT: 8
+  response: 7E80462057D60
+- expected_values:
     MAVERICK_AAT_ALT: 27
   response: 7E80462057D86
 - expected_values:

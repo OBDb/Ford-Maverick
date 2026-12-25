@@ -17,3 +17,6 @@ test_cases:
 - expected_values:
     MAVERICK_CONTACTOR_V_POSITIVE: 218.05
   response: 7EC05624805552D
+- expected_values:
+    MAVERICK_CONTACTOR_V_POSITIVE: 230.13
+  response: 7EC0562480559E5

@@ -6,6 +6,9 @@ test_cases:
     224810
     7EC056248102631
 - expected_values:
+    MAVERICK_HVBAT_AGE: 14310
+  response: 7EC056248100F87
+- expected_values:
     MAVERICK_HVBAT_AGE: 26964
   response: 7EC056248101D42
 - expected_values:

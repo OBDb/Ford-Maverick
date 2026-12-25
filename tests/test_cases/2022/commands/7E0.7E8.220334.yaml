@@ -4,6 +4,9 @@ test_cases:
     MAVERICK_PCM_CYL_HEAD_T_CORR: 31.26562
   response: 7E80562033407D1
 - expected_values:
+    MAVERICK_PCM_CYL_HEAD_T_CORR: 51.96875
+  response: 7E8056203340CFE
+- expected_values:
     MAVERICK_PCM_CYL_HEAD_T_CORR: 93.57812
   response: '7E8056203341765'
 - expected_values:

@@ -6,6 +6,9 @@ test_cases:
     22F40F
     7E80462F40F47
 - expected_values:
+    MAVERICK_IAT_ALT2: 17
+  response: 7E80462F40F39
+- expected_values:
     MAVERICK_IAT_ALT2: 31
   response: 7E80462F40F47
 - expected_values:

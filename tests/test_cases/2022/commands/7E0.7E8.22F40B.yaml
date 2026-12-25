@@ -6,5 +6,11 @@ test_cases:
     22F40B
     7E80462F40B60
 - expected_values:
+    MAVERICK_MAP: 10.73288
+  response: 7E80462F40B4A
+- expected_values:
     MAVERICK_MAP: 13.92374
   response: 7E80462F40B60
+- expected_values:
+    MAVERICK_MAP: 14.35886
+  response: 7E80462F40B63

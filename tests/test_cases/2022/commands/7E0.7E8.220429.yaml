@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.220429
+test_cases:
+- expected_values:
+    MAVERICK_FUEL_T_7E0: 60
+  response: 7E8056204290F00

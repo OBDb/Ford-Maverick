@@ -6,6 +6,9 @@ test_cases:
     229800
     7E8056298000529
 - expected_values:
+    MAVERICK_AC_P_SENS_V: 0.96191
+  response: 7E80562980003D9
+- expected_values:
     MAVERICK_AC_P_SENS_V: 1.29004
   response: '7E8056298000529'
 - expected_values:

@@ -6,6 +6,9 @@ test_cases:
     222814
     72E0562281402D0
 - expected_values:
+    MAVERICK_TP_FR: 28.95
+  response: '72E056228140243'
+- expected_values:
     MAVERICK_TP_FR: 36
   response: 72E0562281402D0
 - expected_values:

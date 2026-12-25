@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2203C0
+test_cases:
+- expected_values:
+    MAVERICK_MIS_MON_STAT: 0
+  response: 7E8046203C000
+- expected_values:
+    MAVERICK_MIS_MON_STAT: 0
+  response: 7E8046203C00D
+- expected_values:
+    MAVERICK_MIS_MON_STAT: 0
+  response: 7E8046203C017
+- expected_values:
+    MAVERICK_MIS_MON_STAT: 0
+  response: 7E8046203C06C
+- expected_values:
+    MAVERICK_MIS_MON_STAT: 0
+  response: 7E8046203C06F
+- expected_values:
+    MAVERICK_MIS_MON_STAT: 1
+  response: 7E8046203C081
+- expected_values:
+    MAVERICK_MIS_MON_STAT: 1
+  response: 7E8046203C0BF
+- expected_values:
+    MAVERICK_MIS_MON_STAT: 1
+  response: 7E8046203C0C3
+- expected_values:
+    MAVERICK_MIS_MON_STAT: 1
+  response: 7E8046203C0C6

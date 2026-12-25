@@ -9,6 +9,9 @@ test_cases:
     MAVERICK_LVB_DCDC_HV_CURRENT: 0.1
   response: 74E0462483A01
 - expected_values:
+    MAVERICK_LVB_DCDC_HV_CURRENT: 1.2
+  response: 74E0462483A0C
+- expected_values:
     MAVERICK_LVB_DCDC_HV_CURRENT: 2.1
   response: 74E0462483A15
 - expected_values:

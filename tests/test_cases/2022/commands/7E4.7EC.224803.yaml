@@ -9,5 +9,8 @@ test_cases:
     MAVERICK_POSITIVE_LEAKAGE_V: 2.498
   response: 7EC0562480309C2
 - expected_values:
+    MAVERICK_POSITIVE_LEAKAGE_V: 2.499
+  response: 7EC0562480309C3
+- expected_values:
     MAVERICK_POSITIVE_LEAKAGE_V: 2.703
   response: 7EC056248030A8F

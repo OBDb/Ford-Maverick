@@ -9,6 +9,9 @@ test_cases:
     MAVERICK_CURRENT_HIGH_RANGE: 1.12
   response: 7EC056248090070
 - expected_values:
+    MAVERICK_CURRENT_HIGH_RANGE: 654.79
+  response: 7EC05624809FFC7
+- expected_values:
     MAVERICK_CURRENT_HIGH_RANGE: 655
   response: 7EC05624809FFF7
 - expected_values:
