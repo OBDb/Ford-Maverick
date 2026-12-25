@@ -11,3 +11,6 @@ test_cases:
 - expected_values:
     MAVERICK_IGN_TIM_CYL1: -15
   response: 7E80562116BFFC4
+- expected_values:
+    MAVERICK_IGN_TIM_CYL1: -11.5
+  response: 7E80562116BFFD2

@@ -6,5 +6,8 @@ test_cases:
     224815
     7EC0462481580
 - expected_values:
+    MAVERICK_CHG_POWER_LIM: 14
+  response: 7EC0462481538
+- expected_values:
     MAVERICK_CHG_POWER_LIM: 32
   response: 7EC0462481580

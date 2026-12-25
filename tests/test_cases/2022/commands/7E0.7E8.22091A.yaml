@@ -8,3 +8,6 @@ test_cases:
 - expected_values:
     MAVERICK_ETC_ANG_DES: 8
   response: 7E80562091A1000
+- expected_values:
+    MAVERICK_ETC_ANG_DES: 9.86133
+  response: 7E80562091A13B9

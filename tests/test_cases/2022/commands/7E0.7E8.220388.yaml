@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     MAVERICK_PCM_MISF_ACCEL_CYL2_NORM: 0
   response: '7E80462038800'
+- expected_values:
+    MAVERICK_PCM_MISF_ACCEL_CYL2_NORM: 0.60938
+  response: '7E80462038827'

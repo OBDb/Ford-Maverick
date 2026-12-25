@@ -15,5 +15,5 @@ test_cases:
     MAVERICK_HVBAT_SOC: 54.26
   response: 7EC0562480169FA
 - expected_values:
-    MAVERICK_HVBAT_SOC: 57.186
-  response: 7EC056248016FB1
+    MAVERICK_HVBAT_SOC: 69.662
+  response: 7EC05624801880F

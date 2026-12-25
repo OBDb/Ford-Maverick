@@ -8,3 +8,6 @@ test_cases:
 - expected_values:
     MAVERICK_PCM_ACT_ENG_PCT_TRQ: 0
   response: 7E80462F4627D
+- expected_values:
+    MAVERICK_PCM_ACT_ENG_PCT_TRQ: 41
+  response: 7E80462F462A6

@@ -9,6 +9,9 @@ test_cases:
     MAVERICK_CAT_TEMP: 31
   response: 7E80562F43C02C6
 - expected_values:
+    MAVERICK_CAT_TEMP: 480.9
+  response: 7E80562F43C1459
+- expected_values:
     MAVERICK_CAT_TEMP: 583
   response: 7E80562F43C1856
 - expected_values:

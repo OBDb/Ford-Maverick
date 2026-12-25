@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.22F405
+test_cases:
+- expected_values:
+    MAVERICK_CYL_HEAD_T_7E0_2: 52
+  response: 7E80462F4055C
+- expected_values:
+    MAVERICK_CYL_HEAD_T_7E0_2: 53
+  response: 7E80462F4055D
+- expected_values:
+    MAVERICK_CYL_HEAD_T_7E0_2: 54
+  response: 7E80462F4055E
+- expected_values:
+    MAVERICK_CYL_HEAD_T_7E0_2: 55
+  response: 7E80462F4055F
+- expected_values:
+    MAVERICK_CYL_HEAD_T_7E0_2: 56
+  response: 7E80462F40560
+- expected_values:
+    MAVERICK_CYL_HEAD_T_7E0_2: 57
+  response: 7E80462F40561
+- expected_values:
+    MAVERICK_CYL_HEAD_T_7E0_2: 58
+  response: 7E80462F40562
+- expected_values:
+    MAVERICK_CYL_HEAD_T_7E0_2: 60
+  response: 7E80462F40564

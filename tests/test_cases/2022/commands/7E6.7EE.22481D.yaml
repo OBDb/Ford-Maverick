@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     MAVERICK_PRIMARY_MOTOR_V: 218.3
   response: 7EE0562481D0887
+- expected_values:
+    MAVERICK_PRIMARY_MOTOR_V: 229.8
+  response: 7EE0562481D08FA

@@ -8,3 +8,9 @@ test_cases:
 - expected_values:
     MAVERICK_ENG_LOAD_PCT: 0
   response: 7E80462F40400
+- expected_values:
+    MAVERICK_ENG_LOAD_PCT: 39.21569
+  response: 7E80462F40464
+- expected_values:
+    MAVERICK_ENG_LOAD_PCT: 74.11765
+  response: 7E80462F404BD

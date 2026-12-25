@@ -6,6 +6,9 @@ test_cases:
     220604
     7E80562060402F5
 - expected_values:
+    MAVERICK_PCM_A_C_REFRIG_P: 479
+  response: 7E80562060401DF
+- expected_values:
     MAVERICK_PCM_A_C_REFRIG_P: 757
   response: 7E80562060402F5
 - expected_values:

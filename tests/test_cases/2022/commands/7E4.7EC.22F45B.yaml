@@ -1,0 +1,20 @@
+command_id: 7E4.7EC.22F45B
+test_cases:
+- expected_values:
+    MAVERICK_HYBRID_BAT_PACK: 67.45098
+  response: 7EC0462F45BAC
+- expected_values:
+    MAVERICK_HYBRID_BAT_PACK: 67.84314
+  response: 7EC0462F45BAD
+- expected_values:
+    MAVERICK_HYBRID_BAT_PACK: 68.23529
+  response: 7EC0462F45BAE
+- expected_values:
+    MAVERICK_HYBRID_BAT_PACK: 69.01961
+  response: 7EC0462F45BB0
+- expected_values:
+    MAVERICK_HYBRID_BAT_PACK: 69.41176
+  response: 7EC0462F45BB1
+- expected_values:
+    MAVERICK_HYBRID_BAT_PACK: 69.80392
+  response: 7EC0462F45BB2

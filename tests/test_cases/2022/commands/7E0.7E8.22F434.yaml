@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22F434
+test_cases:
+- expected_values:
+    MAVERICK_AIR_FUEL_RAT: 14.42452
+  response: 7E80762F4347E1D7FE3
+- expected_values:
+    MAVERICK_AIR_FUEL_RAT: 15.10766
+  response: 7E80762F43484167FFC
+- expected_values:
+    MAVERICK_AIR_FUEL_RAT: 15.11168
+  response: 7E80762F434841F7FFD
+- expected_values:
+    MAVERICK_AIR_FUEL_RAT: 15.23097
+  response: 7E80762F434852A8000
+- expected_values:
+    MAVERICK_AIR_FUEL_RAT: 15.32256
+  response: 7E80762F43485F78002
+- expected_values:
+    MAVERICK_AIR_FUEL_RAT: 18.79454
+  response: 7E80762F434A452803D

@@ -9,6 +9,9 @@ test_cases:
     MAVERICK_LVB_DCDC_LV_CURRENT: 0
   response: '74E0462483600'
 - expected_values:
+    MAVERICK_LVB_DCDC_LV_CURRENT: 16
+  response: '74E0462483610'
+- expected_values:
     MAVERICK_LVB_DCDC_LV_CURRENT: 30
   response: 74E046248361E
 - expected_values:

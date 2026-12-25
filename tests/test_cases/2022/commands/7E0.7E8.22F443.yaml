@@ -8,3 +8,6 @@ test_cases:
 - expected_values:
     MAVERICK_ENG_LOAD_ACT: 0
   response: 7E80562F4430000
+- expected_values:
+    MAVERICK_ENG_LOAD_ACT: 46.27451
+  response: 7E80562F4430076

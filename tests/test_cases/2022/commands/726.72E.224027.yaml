@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     MAVERICK_12V_AGE: 2136
   response: '72E056240270059'
+- expected_values:
+    MAVERICK_12V_AGE: 4704
+  response: 72E0562402700C4

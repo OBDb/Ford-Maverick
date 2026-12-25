@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     MAVERICK_MAP_V: 3.85254
   response: 7E8056203010F69
+- expected_values:
+    MAVERICK_MAP_V: 3.95898
+  response: 7E8056203010FD6

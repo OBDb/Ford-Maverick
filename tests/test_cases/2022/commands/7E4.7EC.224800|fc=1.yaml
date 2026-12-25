@@ -6,6 +6,9 @@ test_cases:
     224800
     7EC046248004E
 - expected_values:
+    MAVERICK_HVBAT_T: 2
+  response: 7EC0462480034
+- expected_values:
     MAVERICK_HVBAT_T: 28
   response: 7EC046248004E
 - expected_values:
