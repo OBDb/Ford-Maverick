@@ -18,5 +18,8 @@ test_cases:
     MAVERICK_MIN_MODULE_V: 3.638
   response: 7EC056248400E36
 - expected_values:
+    MAVERICK_MIN_MODULE_V: 3.683
+  response: 7EC056248400E63
+- expected_values:
     MAVERICK_MIN_MODULE_V: 3.828
   response: 7EC056248400EF4

@@ -13,5 +13,8 @@ test_cases:
     MAVERICK_AVG_MODULE_V: 3.642
   response: 7EC056248410E3A
 - expected_values:
+    MAVERICK_AVG_MODULE_V: 3.696
+  response: 7EC056248410E70
+- expected_values:
     MAVERICK_AVG_MODULE_V: 3.834
   response: 7EC056248410EFA

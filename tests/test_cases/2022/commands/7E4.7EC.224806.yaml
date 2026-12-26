@@ -12,6 +12,9 @@ test_cases:
     MAVERICK_CONTACTOR_V_NEGATIVE: 0.81
   response: 7EC056248060051
 - expected_values:
+    MAVERICK_CONTACTOR_V_NEGATIVE: 0.82
+  response: 7EC056248060052
+- expected_values:
     MAVERICK_CONTACTOR_V_NEGATIVE: 0.85
   response: 7EC056248060055
 - expected_values:

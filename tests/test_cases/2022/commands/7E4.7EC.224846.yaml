@@ -9,6 +9,9 @@ test_cases:
     MAVERICK_BAT_CLT_INLET_T: 2
   response: 7EC0462484634
 - expected_values:
+    MAVERICK_BAT_CLT_INLET_T: 13
+  response: 7EC046248463F
+- expected_values:
     MAVERICK_BAT_CLT_INLET_T: 28
   response: 7EC046248464E
 - expected_values:

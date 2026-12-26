@@ -1,14 +1,14 @@
 command_id: 7E0.7E8.22038F
 test_cases:
 - expected_values:
-    MAVERICK_ECT: 31.28125
-  response: 7E80562038F07D2
+    MAVERICK_ECT: 21.71875
+  response: 7E80562038F056E
 - expected_values:
-    MAVERICK_ECT: 52.09375
-  response: 7E80562038F0D06
+    MAVERICK_ECT: 43.89062
+  response: 7E80562038F0AF9
 - expected_values:
-    MAVERICK_ECT: 55.64062
-  response: 7E80562038F0DE9
+    MAVERICK_ECT: 56.01562
+  response: 7E80562038F0E01
 - expected_values:
     MAVERICK_ECT: 93.64062
   response: 7E80562038F1769

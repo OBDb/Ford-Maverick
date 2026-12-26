@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     MAVERICK_BAT_PACK_LIFETIME: 10660
   response: 7EC0562485D042A
+- expected_values:
+    MAVERICK_BAT_PACK_LIFETIME: 10670
+  response: 7EC0562485D042B

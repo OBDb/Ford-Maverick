@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     MAVERICK_BAT_QUIESCENT: 16
   response: 72E0562402507F0
+- expected_values:
+    MAVERICK_BAT_QUIESCENT: 17
+  response: 72E0562402507F2
