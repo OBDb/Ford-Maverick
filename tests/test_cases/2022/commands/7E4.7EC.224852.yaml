@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     MAVERICK_BAT_DCHG_POWER_LIM: 25
   response: 7EC0462485219
+- expected_values:
+    MAVERICK_BAT_DCHG_POWER_LIM: 27
+  response: 7EC046248521B

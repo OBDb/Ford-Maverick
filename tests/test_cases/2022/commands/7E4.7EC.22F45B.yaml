@@ -1,6 +1,9 @@
 command_id: 7E4.7EC.22F45B
 test_cases:
 - expected_values:
+    MAVERICK_HYBRID_BAT_PACK: 63.13725
+  response: 7EC0462F45BA1
+- expected_values:
     MAVERICK_HYBRID_BAT_PACK: 67.45098
   response: 7EC0462F45BAC
 - expected_values:

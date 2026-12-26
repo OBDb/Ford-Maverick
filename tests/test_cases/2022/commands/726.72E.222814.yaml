@@ -9,6 +9,21 @@ test_cases:
     MAVERICK_TP_FR: 28.95
   response: '72E056228140243'
 - expected_values:
+    MAVERICK_TP_FR: 30.15
+  response: 72E05622814025B
+- expected_values:
+    MAVERICK_TP_FR: 30.4
+  response: '72E056228140260'
+- expected_values:
+    MAVERICK_TP_FR: 30.65
+  response: '72E056228140265'
+- expected_values:
+    MAVERICK_TP_FR: 31.15
+  response: 72E05622814026F
+- expected_values:
+    MAVERICK_TP_FR: 31.4
+  response: '72E056228140274'
+- expected_values:
     MAVERICK_TP_FR: 36
   response: 72E0562281402D0
 - expected_values:

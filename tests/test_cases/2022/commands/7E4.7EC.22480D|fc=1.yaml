@@ -6,6 +6,9 @@ test_cases:
     22480D
     7EC0562480D5538
 - expected_values:
+    MAVERICK_HVBAT_V: 212.78
+  response: 7EC0562480D531E
+- expected_values:
     MAVERICK_HVBAT_V: 217.67
   response: 7EC0562480D5507
 - expected_values:

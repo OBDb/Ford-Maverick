@@ -6,6 +6,15 @@ test_cases:
     224028
     72E0462402850
 - expected_values:
+    MAVERICK_12V_SOC: 74
+  response: 72E046240284A
+- expected_values:
+    MAVERICK_12V_SOC: 75
+  response: 72E046240284B
+- expected_values:
+    MAVERICK_12V_SOC: 76
+  response: 72E046240284C
+- expected_values:
     MAVERICK_12V_SOC: 78
   response: 72E046240284E
 - expected_values:
