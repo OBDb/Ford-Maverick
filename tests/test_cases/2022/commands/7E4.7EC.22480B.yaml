@@ -9,8 +9,8 @@ test_cases:
     MAVERICK_HVBAT_CURRENT: 0.08
   response: 7EC0562480B0004
 - expected_values:
-    MAVERICK_HVBAT_CURRENT: -4.04
-  response: 7EC0562480BFF36
+    MAVERICK_HVBAT_CURRENT: -4.4
+  response: 7EC0562480BFF24
 - expected_values:
     MAVERICK_HVBAT_CURRENT: -0.02
   response: 7EC0562480BFFFF
