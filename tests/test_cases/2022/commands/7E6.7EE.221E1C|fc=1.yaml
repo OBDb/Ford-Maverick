@@ -6,8 +6,8 @@ test_cases:
     221E1C
     7EE05621E1C01AE
 - expected_values:
-    MAVERICK_TT: 4.0625
-  response: 7EE05621E1C0041
+    MAVERICK_TT: 1.625
+  response: 7EE05621E1C001A
 - expected_values:
     MAVERICK_TT: 15.4375
   response: 7EE05621E1C00F7
