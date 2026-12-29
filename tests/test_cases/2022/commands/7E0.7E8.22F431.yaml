@@ -9,5 +9,8 @@ test_cases:
     MAVERICK_DIST_DTC_CLR: 125
   response: 7E80562F431007D
 - expected_values:
-    MAVERICK_DIST_DTC_CLR: 177
-  response: 7E80562F43100B1
+    MAVERICK_DIST_DTC_CLR: 247
+  response: 7E80562F43100F7
+- expected_values:
+    MAVERICK_DIST_DTC_CLR: 287
+  response: 7E80562F431011F
