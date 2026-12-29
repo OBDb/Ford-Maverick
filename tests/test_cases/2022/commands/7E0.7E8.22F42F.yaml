@@ -11,8 +11,8 @@ test_cases:
     22F42F
     7E80462F42FA1
 - expected_values:
-    MAVERICK_FLI_7E0_7E0: 61.96078
-  response: 7E80462F42F9E
+    MAVERICK_FLI_7E0_7E0: 47.45098
+  response: 7E80462F42F79
 - expected_values:
     MAVERICK_FLI_7E0_7E0: 62.35294
   response: 7E80462F42F9F

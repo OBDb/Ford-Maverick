@@ -9,8 +9,8 @@ test_cases:
     MAVERICK_RPM: 0
   response: 7E80562F40C0000
 - expected_values:
-    MAVERICK_RPM: 1465.75
-  response: 7E80562F40C16E7
+    MAVERICK_RPM: 1917
+  response: 7E80562F40C1DF4
 - expected_values:
-    MAVERICK_RPM: 2031.5
-  response: 7E80562F40C1FBE
+    MAVERICK_RPM: 2440.75
+  response: 7E80562F40C2623
