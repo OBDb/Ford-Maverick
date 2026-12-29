@@ -6,8 +6,8 @@ test_cases:
     224194
     7E8056241941497
 - expected_values:
-    MAVERICK_DTE: 507.4
-  response: 7E80562419413D2
+    MAVERICK_DTE: 503.7
+  response: 7E80562419413AD
 - expected_values:
     MAVERICK_DTE: 536.2
   response: 7E80562419414F2

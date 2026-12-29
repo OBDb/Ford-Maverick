@@ -9,8 +9,8 @@ test_cases:
     MAVERICK_TT: 1.625
   response: 7EE05621E1C001A
 - expected_values:
-    MAVERICK_TT: 15.4375
-  response: 7EE05621E1C00F7
+    MAVERICK_TT: 15.6875
+  response: 7EE05621E1C00FB
 - expected_values:
     MAVERICK_TT: 16.125
   response: 7EE05621E1C0102

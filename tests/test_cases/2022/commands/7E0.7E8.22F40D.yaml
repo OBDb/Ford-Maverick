@@ -9,5 +9,5 @@ test_cases:
     MAVERICK_VSS: 0
   response: 7E80462F40D00
 - expected_values:
-    MAVERICK_VSS: 80
-  response: 7E80462F40D50
+    MAVERICK_VSS: 118
+  response: 7E80462F40D76
